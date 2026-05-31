@@ -138,3 +138,17 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# virtual environment
+venv/
+.venv/
+
+# Training logs
+*.log
+
+# Checkpoint files
+*.ckpt
+
+# Project-specific
+train_output*.log
+train_gpu.log
